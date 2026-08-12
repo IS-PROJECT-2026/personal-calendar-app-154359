@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Personal Calendar</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="calendar-panel">
+        <header class="calendar-header">
+          <h1>Personal Calendar</h1>
+          <div class="calendar-controls">
+            <button id="prev-month" type="button" aria-label="Previous month">Prev</button>
+            <button id="today" type="button">Today</button>
+            <button id="next-month" type="button" aria-label="Next month">Next</button>
+          </div>
+        </header>
+
+        <h2 id="month-label" class="month-label" aria-live="polite"></h2>
+
+        <div class="weekday-row" aria-hidden="true">
+          <span>Sun</span>
+          <span>Mon</span>
+          <span>Tue</span>
+          <span>Wed</span>
+          <span>Thu</span>
+          <span>Fri</span>
+          <span>Sat</span>
+        </div>
+
+        <section id="calendar-grid" class="calendar-grid" aria-label="Calendar days"></section>
+      </section>
+
+      <aside class="events-panel">
+        <h3 id="selected-date-label">Select a date</h3>
+
+        <form id="event-form" class="event-form">
+          <label for="event-title">Event</label>
+          <input
+            id="event-title"
+            name="event-title"
+            type="text"
+            maxlength="80"
+            placeholder="e.g. Team standup"
+            required
+          />
+          <button type="submit">Add Event</button>
+        </form>
+
+        <ul id="event-list" class="event-list" aria-live="polite"></ul>
+      </aside>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
