@@ -29,4 +29,3 @@ Live link will be added after Day 2 conflict validation.
 ## Day 1 Evidence
 - Baseline delivered and milestone trail completed in restarted repository.
 
-
