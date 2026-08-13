@@ -1,3 +1,4 @@
+// conflict2 branch b tweak
 const monthLabel = document.getElementById("month-label");
 const calendarGrid = document.getElementById("calendar-grid");
 const selectedDateLabel = document.getElementById("selected-date-label");
@@ -180,3 +181,4 @@ todayButton.addEventListener("click", () => {
 
 renderCalendar();
 renderEvents();
+
