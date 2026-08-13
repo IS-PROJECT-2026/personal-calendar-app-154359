@@ -24,8 +24,9 @@ A static personal calendar web app built for the IS-PROJECT-2026 Git workflow as
 ## Deployment
 
 This project is designed for GitHub Pages static hosting with a no-backend architecture.
-Live link will be added after deployment.
+Live link is published after deployment verification checks.
 
 ## Day 1 Evidence
 - Baseline delivered and milestone trail completed in restarted repository.
+
 
