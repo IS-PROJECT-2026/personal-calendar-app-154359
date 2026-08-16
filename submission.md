@@ -59,28 +59,32 @@ Demonstrate your workflow mechanics by embedding your screenshots below.
 ### A. Milestones and Issues
 *Provide a screenshot showing your active milestone(s) and the granular tracking issues linked directly to them.*
 
-[PASTE: Milestone 3 page screenshot showing linked issues #6, #7, #8]
+<img width="1224" height="433" alt="Screenshot 2026-08-16 141851" src="https://github.com/user-attachments/assets/527546dc-a305-4bf8-9544-321c0a298a77" />
+
 
 * **Caption:** Milestones were used to group project phases; each issue was linked before work started.
 
 ### B. Project Board
 *Provide a screenshot of your GitHub Project Board with your issues organized dynamically across columns (To Do, In Progress, Done).*
 
-[PASTE: Personal Calendar Workflow board screenshot with To Do / In Progress / Done columns]
+<img width="1027" height="912" alt="Screenshot 2026-08-15 155101" src="https://github.com/user-attachments/assets/4691549b-7888-4cb6-8365-5a89fb021c51" />
+
 
 * **Caption:** Issues were actively moved across To Do, In Progress, and Done as work progressed.
 
 ### C. Branching Architecture
 *Provide a screenshot showing your local or remote Git branch list, highlighting your use of conventional, issue-linked naming patterns (e.g., `feat/`, `fix/`, `style/`).*
+<img width="1335" height="637" alt="Screenshot 2026-08-16 153930" src="https://github.com/user-attachments/assets/867fa366-6b94-4f55-9e4a-569764d8186a" />
 
-[PASTE: Terminal screenshot of git branch list showing feat/* and fix/* issue-linked branches]
+
 
 * **Caption:** Development was isolated on issue-linked branches and merged through workflow checkpoints.
 
 ### D. Pull Requests & Traceability
 *Provide a screenshot of a completed or open Pull Request (PR) on GitHub that clearly shows it is linked to a related development issue.*
 
-[PASTE: PR #2 screenshot showing merge and issue traceability details]
+<img width="1277" height="754" alt="image" src="https://github.com/user-attachments/assets/0ea6d1ae-9448-4de1-bfd9-6be9d902f4d5" />
+
 
 * **Caption:** This PR demonstrates review/merge workflow and links implementation changes to tracked work.
 
@@ -101,21 +105,25 @@ You must engineer **three merge conflicts**, each triggered by a **different cau
 #### Step 1: Generating the Clash
 *Screenshot showing the merge attempt and the conflict warning.*
 
-[PASTE SCREENSHOT OF ATTEMPTED MERGE / TERMINAL WARNING HERE]
+<img width="1044" height="393" alt="Screenshot 2026-08-16 135020" src="https://github.com/user-attachments/assets/3d76c1d6-e2bc-47c6-a92a-e1e75b4d2739" />
+
 
 * **Caption:** Branches `evidence/c1-b` and `evidence/c1-a` edited the same line in `evidence/conflict_demo_1.txt`, producing a content conflict.
 
 #### Step 2: Inside the Code Editor (Conflict Markers)
 *Screenshot showing the raw, unresolved conflict markers (`<<<<<<< HEAD`, `=======`, `>>>>>>>`) in your editor.*
 
-[PASTE SCREENSHOT OF RAW CONFLICT MARKERS HERE]
+<img width="907" height="610" alt="image" src="https://github.com/user-attachments/assets/2bacd0ac-07fc-4277-a940-31475870d680" />
+
+
 
 * **Caption:** Raw markers showed competing edits from both branches; the final resolution combined the intended meaning into one line.
 
 #### Step 3: Resolution & Clean Merge
 *Screenshot of your clean Git history or completed PR showing the conflict was resolved and merged.*
 
-[PASTE SCREENSHOT OF CLEAN RESOLUTION HERE]
+<img width="1277" height="754" alt="Screenshot 2026-08-16 154136" src="https://github.com/user-attachments/assets/51ed4c56-4d3f-4192-9a91-af521d89c132" />
+
 
 * **Caption:** Conflict was resolved, staged, and committed with a clean merge-resolution history.
 
@@ -127,7 +135,9 @@ You must engineer **three merge conflicts**, each triggered by a **different cau
 
 **Why does this cause trigger a conflict?** One branch deleted `evidence/conflict_demo_2.txt` while the other branch modified it. Git could not automatically decide whether to keep the deletion or keep the modified file, so it raised a modify/delete conflict.
 
-[PASTE SCREENSHOT OF CONFLICT MARKERS FOR CONFLICT 2 HERE]
+<img width="1011" height="542" alt="Screenshot 2026-08-16 140116" src="https://github.com/user-attachments/assets/43e0af49-b74d-4aac-901a-23978bfe54fa" />
+
+
 
 * **Caption:** `evidence/c2r-delete` removed `evidence/conflict_demo_2.txt` while `evidence/c2r-modify` changed it, producing `CONFLICT (modify/delete)`.
 
@@ -138,8 +148,8 @@ You must engineer **three merge conflicts**, each triggered by a **different cau
 **What cause did you use?** Rename-vs-modify collision
 
 **Why does this cause trigger a conflict?** One branch renamed the original file and edited the renamed copy while the other branch modified the original path. Git detected competing path-history changes and surfaced a modify/delete style conflict.
+<img width="1031" height="356" alt="Screenshot 2026-08-16 140639" src="https://github.com/user-attachments/assets/38eac324-5c38-4546-aeac-a04a4d7f4951" />
 
-[PASTE SCREENSHOT OF CONFLICT MARKERS FOR CONFLICT 3 HERE]
 
 * **Caption:** `evidence/c3r-rename` renamed `evidence/conflict_demo_3.txt` while `evidence/c3r-modify` edited the original file path.
 
