@@ -1,6 +1,8 @@
 # Personal Calendar
 
 A static personal calendar web app built for the IS-PROJECT-2026 Git workflow assignment.
+Live GitHub Pages URL: https://is-project-2026.github.io/personal-calendar-app-154359/
+
 
 ## Features
 
